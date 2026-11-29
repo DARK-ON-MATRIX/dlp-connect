@@ -94,7 +94,7 @@ footer span{display:block;color:#75c8ff;font-size:10px;letter-spacing:4px;margin
 
 <script>
 (()=>{'use strict';
-const API='https://dlp-connect-worker.arturoragusa82.workers.dev',$=id=>document.getElementById(id);
+const API='https://dlp-connect-worker.dark-legion-production.workers.dev',$=id=>document.getElementById(id);
 let socket=null,expires=0,id='',token='',mode='xtream',peerConnected=false;
 function status(t,k=''){ $('status').textContent=t;$('dot').className='dot '+k }
 function message(t,bad=false){const el=$('message');el.textContent=t;el.className='show'+(bad?' bad':'')}
